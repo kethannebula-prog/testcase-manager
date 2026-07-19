@@ -1,0 +1,26 @@
+{
+  "testCases": [
+    {
+      "title": "User Login - Valid Credentials",
+      "description": "Verify that a user can log in with valid credentials",
+      "priority": "Critical",
+      "steps": [
+        { "description": "Navigate to login page", "expectedResult": "Login page is displayed" },
+        { "description": "Enter valid username", "expectedResult": "Username field accepts input" },
+        { "description": "Enter valid password", "expectedResult": "Password field accepts masked input" },
+        { "description": "Click Sign In button", "expectedResult": "User is redirected to homepage/dashboard" }
+      ]
+    },
+    {
+      "title": "User Login - Invalid Password",
+      "description": "Verify error message when invalid password is entered",
+      "priority": "High",
+      "steps": [
+        { "description": "Navigate to login page", "expectedResult": "Login page is displayed" },
+        { "description": "Enter valid username", "expectedResult": "Username field accepts input" },
+        { "description": "Enter invalid password", "expectedResult": "Password field accepts masked input" },
+        { "description": "Click Sign In button", "expectedResult": "Error message 'Invalid credentials' is displayed" }
+      ]
+    }
+  ]
+}

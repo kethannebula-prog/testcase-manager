@@ -1,0 +1,10 @@
+TestCaseID,Title,Description,Priority,StepDescription,ExpectedResult
+TC1,Login Test,Verify user can login successfully,High,Enter valid username,Username field accepts input and displays correctly
+TC1,Login Test,Verify user can login successfully,High,Enter valid password,Password field accepts input (masked)
+TC1,Login Test,Verify user can login successfully,High,Click Login button,User is redirected to dashboard page
+TC2,Registration Test,Verify new user registration works,Medium,Enter all required fields,All fields accept input
+TC2,Registration Test,Verify new user registration works,Medium,Accept terms and conditions,Checkbox is selected
+TC2,Registration Test,Verify new user registration works,Medium,Click Register,User account created successfully
+TC3,Search Functionality,Verify search returns correct results,High,Enter search keyword in search bar,Search bar accepts input
+TC3,Search Functionality,Verify search returns correct results,High,Press Enter or click Search icon,Search results page displays matching items
+TC3,Search Functionality,Verify search returns correct results,High,Verify results relevance,All displayed results contain or relate to search term

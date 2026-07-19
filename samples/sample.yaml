@@ -1,0 +1,26 @@
+testCases:
+  - title: "Password Reset"
+    description: "Verify password reset flow via email"
+    priority: "High"
+    steps:
+      - description: "Click 'Forgot Password' link"
+        expectedResult: "Password reset page is displayed"
+      - description: "Enter registered email address"
+        expectedResult: "Email field accepts input"
+      - description: "Click 'Send Reset Link'"
+        expectedResult: "Success message shown and reset email sent"
+      - description: "Open email and click reset link"
+        expectedResult: "Reset password page opens"
+      - description: "Enter and confirm new password"
+        expectedResult: "Password is updated successfully"
+
+  - title: "Logout Test"
+    description: "Verify user can logout successfully"
+    priority: "Medium"
+    steps:
+      - description: "Click user profile icon"
+        expectedResult: "Dropdown menu appears"
+      - description: "Click 'Logout' option"
+        expectedResult: "User session ends"
+      - description: "Verify redirect to login page"
+        expectedResult: "Login page is displayed"
